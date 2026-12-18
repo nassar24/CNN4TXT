@@ -1,3 +1,5 @@
+> Group coursework from a university module. This is a fork of the team repository, kept for reference.
+
 # CNN4TXT
 Texture classification
 
@@ -87,7 +89,6 @@ Your submission will be reviewed and evaluated, and the results will be added to
 
 
 Only one submission is allowed for each participant. Subsequent submissions will be automatically rejected
-
 
 
 
